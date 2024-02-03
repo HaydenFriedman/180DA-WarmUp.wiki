@@ -46,7 +46,7 @@ Wearables often come hand in hand with digital interfaces or web applications fo
 - Offer transcriptions and video captions for people with hearing impairments. 
 
 Some potential tools for analyzing the accessibility of your application include:
-- [WAVE]( https://wave.webaim.org/) – Evaluates overall level of accessibility in a web application.
+- [WAVE]( https://wave.webaim.org/) – Evaluates overall level of accessibility in a web application. **Identifies Web Content Accessibility Guideline errors and emphasizes manual, human assessment of content. Generates a detailed report containing scores outlining a website's compatibility with disabled users relative to existing websites.**
 - [Color Oracle]( https://colororacle.org/) – Simulates different types of color blindness.
 - [Color Check](https://www.oss-usa.com/color-check-ada-image-compliance) – Evaluates the ADA compliance of image elements.
 
