@@ -101,7 +101,7 @@ An example body map of weight distribution. Different regions of the body are co
 
 
 # Conclusion
-This article has established both the need for accessible design and considerations to achieve a more accessible system. Through each consideration, the developer should keep in mind that accessibility is fluid given the target audience of the wearable. Thus, take the listed ideas not as fact but as places to start your research on how to identify potential accessibility concerns and solve them. 
+This article has established both the need for accessible design and considerations to achieve a more accessible system. Through each consideration, the developer should keep in mind that accessibility is fluid given the target audience of the wearable. **It is also important to note that as society becomes technologically more advanced, breakthroughs should be used to make accessibility a ubiquitous quality. Artificial intelligence has already displayed potential in this endeavor through self-driving cars and the previously discussed smart glasses, though industries must adopt a perspective similar to the disability studies lense discussed previously.** Thus, take the listed ideas not as fact but as places to start your research on how to identify potential accessibility concerns and solve them. 
 
 # References
 [1] https://www.interaction-design.org/literature/topics/accessibility
