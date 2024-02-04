@@ -86,6 +86,7 @@ Haptics – Wearables often use vibrations as a notification. This is especially
 
 
 
+
 <p align="center">
 <img src="https://www.clintzeagler.com/wp-content/uploads/2017/08/weight-forpapers-1024x408.jpg" alt="A body map of weight distribution" width="1000"/>
 </p>
