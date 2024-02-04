@@ -82,7 +82,11 @@ Haptics – Wearables often use vibrations as a notification. This is especially
 
 **An example of technology that attempts to satisfy these guidelines for the sake of accessibility is the Envision-Google Smart Glasses. The goal of creating this wearable was to enable visually impaired users to dynamically interact with their surrounding environment through access to otherwise unattainable visual information. The streamlined design of the product demonstrates cognizance of the weight distribution and body motion considerations with regard to disabled users. Additionally, the integration of artificial intelligence and computer vision in the product facilitates the procession and audible announcement of visual stimuli. Though this article is not sponsoring this product, the Smart Glasses wearable demonstrates how large corporations can successfully create technologically powerful wearables with accessibility as a primary goal.** 
 
+![](https://assets-global.website-files.com/5ac150ab7e9bbe927474fbde/5e619e81280007dd34c79296_ai%20bg-poster-00001.jpg)
+**Envision Smart AI Glasses provide an example of an inclusive wearable**
+
 **Existing wearables can become compatible with a wider demographic by abiding by these guidelines; The Oculus Quest Virtual Reality Goggles is one such gadget, and though it offers some accessible features it can make its design more inclusive. The physical enclosure of the product could take into consideration individuals with particular sensitivities, becoming more lightweight and gentle to wear. Similarly, the proxemics of the device should also be more fine-tuned for motor-impaired users who require certain appliances for mobility such as wheelchairs or prosthetics.**
+
 
 
 
@@ -93,6 +97,8 @@ Haptics – Wearables often use vibrations as a notification. This is especially
 <p align="center">
 An example body map of weight distribution. Different regions of the body are colored based around the amount of weight that can be placed in the area before discomfort [5].
 </p>
+
+
 
 # Conclusion
 This article has established both the need for accessible design and considerations to achieve a more accessible system. Through each consideration, the developer should keep in mind that accessibility is fluid given the target audience of the wearable. Thus, take the listed ideas not as fact but as places to start your research on how to identify potential accessibility concerns and solve them. 
