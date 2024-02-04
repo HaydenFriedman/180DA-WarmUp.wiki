@@ -57,6 +57,10 @@ Some potential tools for analyzing the accessibility of your application include
 A diagram of how accessibility guidelines interface with various parts of the web design process [10].
 </p>
 
+![](https://www.dreamhost.com/blog/wp-content/uploads/2021/07/eca097ea-7cb0-42f7-9a33-4eca892df207_Web-Accessibility-Examples-to-Inspire-You-DreamHost-2.jpg)
+
+**BBC's streaming website provides an example of a navigatable interface with accessible visuals**
+
 # Considerations for Physical Wearable Design
 The following is a list of considerations that developers should take into account during the design process. Developers should take careful consideration of the type of sensing, input/outputs, and locations these devices are worn. Visualizations like body maps can also help to break down these questions and address key areas of concern [5].
 
@@ -75,6 +79,10 @@ Body Motion – Wearables should strive to limit motion as little as possible.
 Haptics – Wearables often use vibrations as a notification. This is especially pertinent in disabled populations where touch and touch sensitivity are vital alternatives to traditional notifications.
 - Consider the sensitivity of the area where the wearable is placed.
 - Consider haptics as an alternative or supplement to common notification methods that use visual or audio cues. 
+
+**An example of technology that attempts to satisfy these guidelines for the sake of accessibility is the Envision-Google Smart Glasses. The goal of creating this wearable was to enable visually impaired users to dynamically interact with their surrounding environment through access to otherwise unattainable visual information. The streamlined design of the product demonstrates cognizance of the weight distribution and body motion considerations with regard to disabled users. Additionally, the integration of artificial intelligence and computer vision in the product facilitates the procession and audible announcement of visual stimuli. Though this article is not sponsoring this product, the Smart Glasses wearable demonstrates how large corporations can successfully create technologically powerful wearables with accessibility as a primary goal.** 
+
+
 
 <p align="center">
 <img src="https://www.clintzeagler.com/wp-content/uploads/2017/08/weight-forpapers-1024x408.jpg" alt="A body map of weight distribution" width="1000"/>
